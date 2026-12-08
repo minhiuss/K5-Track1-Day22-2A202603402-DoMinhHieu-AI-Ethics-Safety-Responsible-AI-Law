@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Mobley v. Workday: hệ thống AI gợi ý ứng viên bị kiện phân biệt tuổi (Mỹ, 2023–2025)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Workday, Inc. (công ty phần mềm quản lý nhân sự) · hệ thống AI gợi ý ứng viên (AI-based applicant recommendation system) trên nền tảng tuyển dụng Workday, được nhiều doanh nghiệp khách hàng dùng [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ · vụ kiện Mobley v. Workday, Inc., Tòa án Liên bang Quận Bắc California, vụ số 23-cv-00770-RFL [2] · nhóm bị ảnh hưởng là ứng viên từ 40 tuổi nộp đơn qua nền tảng Workday từ **24/9/2020** [1] · tòa bác đơn xin bác bỏ vụ kiện lần 2 vào **7/2024**, công nhận sơ bộ vụ kiện tập thể ngày **16/5/2025** [1][2] |
+| 3. AI được dùng để làm gì | Chấm điểm, sắp xếp, xếp hạng hoặc sàng lọc ứng viên ("score, sort, rank, or screen applicants") cho doanh nghiệp đang tuyển [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Cáo buộc, chưa có phán quyết:** nguyên đơn Derek Mobley (trên 40 tuổi) cho rằng công cụ AI của Workday gây tác động bất lợi (disparate impact) cho ứng viên theo tuổi, chủng tộc và khuyết tật; ông nộp hơn 100 đơn qua nền tảng Workday và đều bị từ chối [1][2]. Ngày 16/5/2025 tòa cho phép vụ kiện về tuổi (ADEA) đi tiếp dưới dạng vụ kiện tập thể toàn quốc (opt-in). Workday cho rằng vụ kiện không có cơ sở và nhấn mạnh quyết định chỉ là sơ bộ [1]. |
+| 5. Số liệu có nguồn | **Hơn 100** đơn Mobley nộp qua nền tảng Workday, bị từ chối tất cả [1] <br> **1,1 tỷ** đơn ứng tuyển bị từ chối bằng công cụ phần mềm của Workday trong giai đoạn liên quan, theo chính hồ sơ Workday nộp tòa [2] <br> Nhóm kiện tập thể có thể lên tới **"hàng trăm triệu"** thành viên [2] <br> Mobley và **4** nguyên đơn khác đại diện cho mọi ứng viên **từ 40 tuổi** [1] |
+| 6. Nguồn | [1] "Federal Court Allows Collective Action Lawsuit Over Alleged AI Hiring Bias" · Holland & Knight (Jennifer Lada, Bryan Neal, D'Andre Chapman, Laura Askinazi) · 27/05/2025 · https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged <br> [2] "AI Bias Lawsuit Against Workday Reaches Next Stage as Court Grants Conditional Certification of ADEA Claim" · Proskauer Rose LLP, blog Law and the Workplace · 11/06/2025 · https://www.proskauer.com/blog/ai-bias-lawsuit-against-workday-reaches-next-stage-as-court-grants-conditional-certification-of-adea-claim |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1][2]): tòa đã công nhận sơ bộ vụ kiện tập thể về tuổi ngày 16/5/2025; tòa thấy cáo buộc về "một chính sách thống nhất: dùng hệ thống gợi ý AI của Workday để chấm điểm, sắp xếp, xếp hạng hoặc sàng lọc ứng viên" là đủ cho giai đoạn này [2]; Workday tự nêu con số 1,1 tỷ đơn bị từ chối [2]. <br> **Nhận định của tôi:** khác case 1 (luật tuổi do một công ty tự đặt), ở đây công cụ do một nhà cung cấp làm rồi bán cho nhiều doanh nghiệp, nên nếu có lệch thì lệch nhân rộng qua mọi khách hàng và ứng viên không biết ai chịu trách nhiệm. Đây là suy luận, chưa được tòa xác nhận. <br> **Chưa có bằng chứng:** công cụ có thực sự gây bất lợi cho người từ 40 tuổi hay không (mới là cáo buộc; nguồn [2] chỉ dẫn lời nguyên đơn rằng công cụ "relies on biased training data"); 1,1 tỷ là tổng số đơn bị từ chối, **không** phải số đơn bị từ chối vì tuổi; trong các lần Mobley bị từ chối, bao nhiêu lần do AI và bao nhiêu do người tuyển; kết quả vụ kiện sau 6/2025 (nguồn chỉ cập nhật tới đó). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi hệ thống gợi ý AI của Workday chấm điểm và xếp hạng đơn ứng tuyển, quyết định hồ sơ nào được "gợi ý" cho doanh nghiệp, **trước khi** recruiter của doanh nghiệp đó xem [1][2] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên từ 40 tuổi (không phải người dùng công cụ, chỉ nộp đơn); ứng viên thuộc nhóm chủng tộc hoặc có khuyết tật (cáo buộc khác trong vụ kiện); doanh nghiệp khách hàng của Workday và recruiter của họ; Workday (nhà cung cấp công cụ) |
+| 3. Failure mode | **Thiên lệch (bias / fairness)** — có căn cứ ở mức cáo buộc: vụ kiện dựa trên lý thuyết disparate impact theo tuổi, chủng tộc, khuyết tật [2], và nguyên đơn cho rằng công cụ "relies on biased training data" [2]. **Tin AI quá mức (over reliance)** — chưa đủ dữ liệu, giả thuyết: [1] mô tả ứng viên bị "denied employment recommendations", nguồn không nói recruiter có xem lại hồ sơ không được gợi ý hay không. |
+| 4. Layer bắt đầu lỗi | **Chưa đủ dữ liệu. Giả thuyết: Model (dữ liệu huấn luyện)**, vì nguồn mô tả cáo buộc công cụ "designed in a manner that reflects employer biases and relies on biased training data" và Workday tool có thể tự học trên dân số nhân viên của từng doanh nghiệp [2]. Workday không công bố kiến trúc; tòa chưa kết luận. |
+| 5. Harm xảy ra là gì? | **Ứng viên từ 40 tuổi:** bị mất quyền "cạnh tranh bình đẳng với các ứng viên khác" (cách tòa mô tả thiệt hại chung [2]), có thể mất cơ hội việc làm — **cáo buộc**, chưa được tòa xác nhận. Riêng Mobley: bị từ chối hơn 100 lần [1] — **đã xảy ra**, nhưng chưa chứng minh là do AI. <br> **Ứng viên thuộc nhóm chủng tộc, khuyết tật:** cùng loại thiệt hại — **nguy cơ / cáo buộc**. <br> **Doanh nghiệp khách hàng, recruiter:** dựa vào danh sách gợi ý có thể đã lệch, bỏ lỡ ứng viên tốt, có thể bị liên đới — **nguy cơ**. <br> **Workday:** bị kiện tập thể toàn quốc, có thể là một trong những nhóm kiện tập thể lớn nhất từng được công nhận [2] — **đã xảy ra** (vụ kiện), kết quả chưa có. |
+| 6. Harm lens | Opportunity loss (mất cơ hội việc làm) · Dignity loss (bị đánh giá thấp vì tuổi, chủng tộc, khuyết tật) |
+| 7. Severity | **Cao (ở mức cáo buộc):** tòa mô tả thiệt hại chung là bị "denied the right to compete on equal footing with other candidates" [2], tức chạm trực tiếp tới cơ hội việc làm. Chưa có phán quyết xác nhận thiệt hại thật. |
+| 8. Scale | Theo hồ sơ của Workday, **1,1 tỷ đơn** bị từ chối bằng công cụ của Workday trong giai đoạn liên quan; nhóm kiện tập thể có thể gồm **"hàng trăm triệu"** người [2]. Lưu ý: đây là phạm vi **có thể** bị ảnh hưởng, không phải số người đã được chứng minh bị phân biệt tuổi. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dẫn câu của tòa trong [2]. Scale dùng con số 1,1 tỷ đơn bị từ chối mà Workday tự nêu [2], nhưng con số này gồm mọi lý do từ chối nên chỉ cho biết phạm vi tiếp xúc, không phải số nạn nhân. Probability chưa chấm được vì nguồn không công bố tỷ lệ từ chối theo nhóm tuổi (ví dụ người ≥ 40 bị loại nhiều hơn bao nhiêu % so với người < 40). Frequency chưa chấm được vì nguồn không cho số đơn bị loại mỗi tháng hay mỗi năm. |
