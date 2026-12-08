@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — iTutorGroup: phần mềm tuyển gia sư tự động loại ứng viên lớn tuổi (EEOC kiện, 2022–2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | iTutorGroup, Inc. và các công ty liên kết (ITG), công ty dạy tiếng Anh trực tuyến cho học viên ở Trung Quốc · phần mềm tiếp nhận hồ sơ ứng viên gia sư (recruitment / application software) |
+| 2. Thời gian, địa điểm / bối cảnh | Ứng viên ở Mỹ nộp đơn làm gia sư trực tuyến; tiền dàn xếp trả cho người chứng minh được mình bị ITG loại trong **tháng 3 hoặc 4/2020** [1] · EEOC (Ủy ban Cơ hội Việc làm Bình đẳng Mỹ) nộp đơn kiện **tháng 5/2022**, thỏa thuận dàn xếp nộp ngày **9/8/2023** tại Tòa án Liên bang Quận Đông New York, vụ số 1:22-cv-02565 [1][2] |
+| 3. AI được dùng để làm gì | Sàng lọc tự động hồ sơ ứng viên gia sư: phần mềm đọc ngày sinh ứng viên nhập vào và tự quyết định loại hay giữ hồ sơ, trước khi có người xem [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra (theo cáo buộc của EEOC):** ITG lập trình phần mềm tự động loại ứng viên **nữ từ 55 tuổi** và **nam từ 60 tuổi**, vi phạm Luật Chống phân biệt tuổi tác trong việc làm (ADEA). ITG phủ nhận mọi cáo buộc nhưng chấp nhận dàn xếp: trả tiền, không được hỏi ngày sinh, không được lọc theo tuổi, đào tạo và báo cáo cho EEOC [1][2]. Bloomberg Law gọi đây là vụ kiện phân biệt đối xử bằng AI trong tuyển dụng **đầu tiên** EEOC dàn xếp [2]. |
+| 5. Số liệu có nguồn | **200** ứng viên gia sư đủ điều kiện ở Mỹ bị từ chối vì tuổi, theo đơn kiện tháng 5/2022 [1] <br> Ngưỡng loại: nữ **từ 55** tuổi, nam **từ 60** tuổi [1][2] <br> **365.000 USD** ITG phải trả cho các ứng viên bị loại (50% bồi thường, 50% lương bị mất) [1][2] <br> Thời hạn thỏa thuận: muộn hơn giữa **5 năm** kể từ ngày dàn xếp và **3 năm** kể từ khi ITG tuyển lại ở Mỹ; đào tạo ban đầu **4 giờ** cho quản lý và người tham gia tuyển dụng [1] |
+| 6. Nguồn | [1] "US EEOC's first settlement in AI hiring discrimination" · Norton Rose Fulbright (David Kessler, Susan Linda Ross) · 08/2023 · https://www.nortonrosefulbright.com/en-us/insights/publications/2023/08/us-eeocs-first-settlement-in-ai-hiring-discrimination <br> [2] "EEOC Settles First-of-Its-Kind AI Bias in Hiring Lawsuit" · Bloomberg Law (Annelise Levy) · 10/08/2023 · https://news.bloomberglaw.com/ip-law/eeoc-settles-first-of-its-kind-ai-bias-lawsuit-for-365-000 (paywall; câu trích chứa số: "iTutorGroup Inc. will pay $365,000 to a group of rejected job seekers age 40 and over, according to a consent decree") |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1][2]): EEOC cáo buộc phần mềm của ITG được lập trình để loại nữ ≥ 55 và nam ≥ 60; EEOC nêu 200 ứng viên bị từ chối; ITG đồng ý trả 365.000 USD và bị cấm hỏi ngày sinh, lọc theo tuổi. ITG phủ nhận cáo buộc, dàn xếp không phải là thừa nhận sai phạm và chưa có phán quyết của tòa. <br> **Nhận định của tôi:** lỗi nằm ở một luật cứng do con người đặt vào phần mềm, không phải model tự học ra; tức là "tự động hóa" làm một quyết định phân biệt chạy âm thầm trên mọi hồ sơ. Nếu có người đọc lại hồ sơ bị loại, hoặc ai đó kiểm tỷ lệ loại theo tuổi, lỗi có thể bị phát hiện trước khi bị kiện. Đây là suy luận, nguồn không mô tả quy trình duyệt của ITG. <br> **Chưa có bằng chứng:** phần mềm có dùng machine learning hay chỉ là luật if/else (nguồn chỉ nói "programmed its software"); tổng số ứng viên đã qua phần mềm và tỷ lệ bị loại; ai trong ITG đặt luật này; có recruiter nào xem hồ sơ trước khi bị loại không. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngay khi ứng viên nhập ngày sinh vào đơn ứng tuyển, phần mềm tự động loại hồ sơ **trước khi** có bất kỳ recruiter nào xem [1][2] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên lớn tuổi bị loại (nữ ≥ 55, nam ≥ 60, không phải người dùng công cụ); ứng viên nói chung (phải khai ngày sinh); recruiter và quản lý tuyển dụng của ITG; iTutorGroup (doanh nghiệp); học viên ở Trung Quốc (mất người dạy có kinh nghiệm) |
+| 3. Failure mode | **Thiên lệch (bias / fairness)** — có căn cứ: phần mềm được cáo buộc loại ứng viên theo tuổi và theo ngưỡng khác nhau cho nam và nữ [1][2]. **Không chuyển người (escalation failure)** — căn cứ: [2] mô tả phần mềm "automatically reject" ứng viên lớn tuổi, tức hồ sơ bị loại mà không chuyển cho người xem; nguồn không nhắc tới bước người duyệt nào. |
+| 4. Layer bắt đầu lỗi | **Chưa đủ dữ liệu. Giả thuyết: System message và grounding (luật nghiệp vụ cấu hình cho phần mềm)**, vì nguồn mô tả ITG đã *lập trình* phần mềm loại theo ngưỡng tuổi [1], tức là luật do người đặt, không phải lỗi model tự học. Giả thuyết phụ: **Safety system** thiếu, vì không có bước chặn hay kiểm tra dùng tuổi làm tiêu chí loại. Nguồn không công bố kiến trúc phần mềm, nên không khẳng định lớp Model. |
+| 5. Harm xảy ra là gì? | **Ứng viên lớn tuổi:** mất cơ hội việc làm, bị loại chỉ vì tuổi — **đã xảy ra theo cáo buộc** của EEOC với 200 người [1], chưa được tòa phán quyết. <br> **Ứng viên nói chung:** phải cung cấp ngày sinh, dữ liệu bị dùng để loại — **nguy cơ**. <br> **Recruiter / quản lý ITG:** không thấy được nhóm ứng viên bị loại, ra quyết định tuyển trên danh sách đã lệch — **nguy cơ**, nguồn không mô tả. <br> **iTutorGroup:** bị kiện, trả 365.000 USD, chịu giám sát và đào tạo bắt buộc nhiều năm — **đã xảy ra** [1][2]. <br> **Học viên:** có thể mất gia sư có kinh nghiệm — **nguy cơ**, nguồn không nói. |
+| 6. Harm lens | Opportunity loss (mất cơ hội việc làm) · Dignity loss (bị loại vì tuổi và giới tính) · Financial loss (ứng viên mất thu nhập; ITG mất 365.000 USD) |
+| 7. Severity | **Cao:** theo [1], ứng viên đủ điều kiện "had been denied jobs because of their age", tức bị mất trọn cơ hội việc làm chứ không chỉ bị xếp hạng thấp; dàn xếp coi 50% tiền là lương bị mất (backpay) [1]. |
+| 8. Scale | **200 ứng viên đủ điều kiện ở Mỹ** bị từ chối vì tuổi, theo đơn kiện của EEOC [1]. Phạm vi: ứng viên gia sư ở Mỹ; nguồn không nói phần mềm chạy từ khi nào (tháng 3–4/2020 chỉ là điều kiện nhận tiền dàn xếp [1]). |
+| 9. Probability | **Cao với nhóm trong ngưỡng tuổi:** luật được cáo buộc là loại **tự động** mọi nữ ≥ 55 và nam ≥ 60 [2], nên với ứng viên thuộc nhóm này, khả năng bị loại gần như chắc chắn khi khai đúng ngày sinh. Với toàn bộ ứng viên: Chưa đủ dữ liệu để đánh giá (không có tổng số hồ sơ). |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dựa trên câu của [1] rằng ứng viên bị "denied jobs", và khoản dàn xếp được tính một nửa là lương bị mất. Scale dùng con số 200 trong đơn kiện [1]. Probability dựa trên mô tả "automatically reject" theo ngưỡng tuổi cố định [2], nên chỉ chấm được cho nhóm trong ngưỡng. Frequency chưa chấm được vì nguồn không cho biết phần mềm đã chạy bao lâu, xử lý bao nhiêu hồ sơ mỗi tháng; tháng 3–4/2020 chỉ là khoảng thời gian dùng để xác định ai được nhận tiền [1]. |
